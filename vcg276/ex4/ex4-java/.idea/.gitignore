@@ -1,0 +1,7 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# Only include the Maven run configuration for this project
+*.xml
+!runConfigurations/*

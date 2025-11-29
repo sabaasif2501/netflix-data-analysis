@@ -1,0 +1,323 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6" pages="4">
+  <diagram id="1VDP5XRMTdNRmojFkgYV" name="active MVC">
+    <mxGraphModel dx="1554" dy="914" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="3WUYIHnvJfYnek8ZxrMc-3" target="3WUYIHnvJfYnek8ZxrMc-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-2" value="4. The model pushes&lt;br&gt;the processed information&lt;br&gt;to the view&lt;br&gt;which then updates the UI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="3WUYIHnvJfYnek8ZxrMc-1" vertex="1" connectable="0">
+          <mxGeometry x="-0.256" y="-5" relative="1" as="geometry">
+            <mxPoint x="-58" y="57" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-3" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Model&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="170" y="10" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-4" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; View&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="350" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="3WUYIHnvJfYnek8ZxrMc-9" target="3WUYIHnvJfYnek8ZxrMc-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-6" value="3a. The controller relays&lt;br&gt;information to the model" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="3WUYIHnvJfYnek8ZxrMc-5" vertex="1" connectable="0">
+          <mxGeometry x="-0.2615" relative="1" as="geometry">
+            <mxPoint x="-60" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-9" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Controller&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="70" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="3WUYIHnvJfYnek8ZxrMc-12" target="3WUYIHnvJfYnek8ZxrMc-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-11" value="1. User interacts with the UI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="3WUYIHnvJfYnek8ZxrMc-10" vertex="1" connectable="0">
+          <mxGeometry x="-0.1855" y="11" relative="1" as="geometry">
+            <mxPoint x="35" y="21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-12" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;User&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="280" y="250" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="3WUYIHnvJfYnek8ZxrMc-15" target="3WUYIHnvJfYnek8ZxrMc-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-14" value="2. Signal from the user&#39;s&lt;br&gt;actions reaches the controller" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="3WUYIHnvJfYnek8ZxrMc-13" vertex="1" connectable="0">
+          <mxGeometry x="0.4244" y="-2" relative="1" as="geometry">
+            <mxPoint x="-32" y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3WUYIHnvJfYnek8ZxrMc-15" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;UI&lt;/font&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="350" y="180" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TAI7_OfCGbxmFKKJ1qd6-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" edge="1" parent="1" source="3WUYIHnvJfYnek8ZxrMc-9" target="3WUYIHnvJfYnek8ZxrMc-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="490" y="210" as="sourcePoint" />
+            <mxPoint x="270" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TAI7_OfCGbxmFKKJ1qd6-4" value="3b. The controller relays&lt;br&gt;error information to the view" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="265" y="160" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="passive MVC" id="ceiIPA4Fi1z5XSGru-Vx">
+    <mxGraphModel dx="1554" dy="914" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wDqmH74ngNAPjlqqH5Mh-2" value="3b. The controller relays&lt;br&gt;error information&lt;div&gt;to the view&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="254" y="199" as="geometry" />
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="S3IMN91fKvw-jyASWvEj-1" target="S3IMN91fKvw-jyASWvEj-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-15" value="4. The model signals&lt;br&gt;the controller that&lt;br&gt;the processing is done" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="S3IMN91fKvw-jyASWvEj-8" vertex="1" connectable="0">
+          <mxGeometry x="-0.256" y="-5" relative="1" as="geometry">
+            <mxPoint x="65" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-1" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Model&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="170" y="10" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-2" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; View&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="350" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="S3IMN91fKvw-jyASWvEj-3" target="S3IMN91fKvw-jyASWvEj-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-14" value="3a. The controller relays&lt;br&gt;information to the model" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="S3IMN91fKvw-jyASWvEj-7" vertex="1" connectable="0">
+          <mxGeometry x="-0.2615" relative="1" as="geometry">
+            <mxPoint x="-60" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;strokeColor=#000099;" parent="1" source="S3IMN91fKvw-jyASWvEj-3" target="S3IMN91fKvw-jyASWvEj-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-16" value="5. The controller signals the view&lt;br&gt;that there is updated &lt;br&gt;information in the model" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="S3IMN91fKvw-jyASWvEj-9" vertex="1" connectable="0">
+          <mxGeometry x="-0.38" y="2" relative="1" as="geometry">
+            <mxPoint x="25" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-3" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Controller&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="70" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="S3IMN91fKvw-jyASWvEj-4" target="S3IMN91fKvw-jyASWvEj-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-12" value="1. User interacts with the UI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="S3IMN91fKvw-jyASWvEj-6" vertex="1" connectable="0">
+          <mxGeometry x="-0.1855" y="11" relative="1" as="geometry">
+            <mxPoint x="51" y="21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-4" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;User&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="310" y="260" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="S3IMN91fKvw-jyASWvEj-10" target="S3IMN91fKvw-jyASWvEj-3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="200" />
+              <mxPoint x="300" y="260" />
+              <mxPoint x="130" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-13" value="2. Signal from the user&#39;s&lt;br&gt;actions reaches the controller" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="S3IMN91fKvw-jyASWvEj-11" vertex="1" connectable="0">
+          <mxGeometry x="0.4244" y="-2" relative="1" as="geometry">
+            <mxPoint x="8" y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S3IMN91fKvw-jyASWvEj-10" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;UI&lt;/font&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="350" y="180" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="qtsv3RFIxb-ZN-2RyTd3-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="S3IMN91fKvw-jyASWvEj-1" target="S3IMN91fKvw-jyASWvEj-2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="170" as="sourcePoint" />
+            <mxPoint x="300" y="65" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qtsv3RFIxb-ZN-2RyTd3-2" value="7. The model returns&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;the updated information&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;to the view&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;which then updates the UI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="qtsv3RFIxb-ZN-2RyTd3-1" vertex="1" connectable="0">
+          <mxGeometry x="-0.256" y="-5" relative="1" as="geometry">
+            <mxPoint x="132" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gs2SbbbgVHH1dGXol9WO-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="S3IMN91fKvw-jyASWvEj-2" target="S3IMN91fKvw-jyASWvEj-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="80" as="sourcePoint" />
+            <mxPoint x="170" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gs2SbbbgVHH1dGXol9WO-2" value="6. The view asks for&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;the updated&lt;br&gt;information&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;from the model" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" parent="gs2SbbbgVHH1dGXol9WO-1" vertex="1" connectable="0">
+          <mxGeometry x="-0.256" y="-5" relative="1" as="geometry">
+            <mxPoint x="40" y="33" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="7Tv0w_x_jqyGOHGWf1HL" name="semi-active MVC">
+    <mxGraphModel dx="1554" dy="914" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="SdMHjtnuP0aV-dbJLigc-3" target="SdMHjtnuP0aV-dbJLigc-4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="140" />
+              <mxPoint x="350" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-2" value="4. The model signals&lt;br&gt;the view that there is&lt;br&gt;updated information" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="SdMHjtnuP0aV-dbJLigc-1" vertex="1" connectable="0">
+          <mxGeometry x="-0.256" y="-5" relative="1" as="geometry">
+            <mxPoint x="-40" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NC-T2uHVzg3bfZpJQaHR-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="SdMHjtnuP0aV-dbJLigc-3" target="SdMHjtnuP0aV-dbJLigc-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NC-T2uHVzg3bfZpJQaHR-4" value="6. The model returns&lt;br&gt;the updated information&lt;br&gt;to the view&lt;br&gt;which then updates the UI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="NC-T2uHVzg3bfZpJQaHR-1" vertex="1" connectable="0">
+          <mxGeometry x="0.4638" y="2" relative="1" as="geometry">
+            <mxPoint x="58" y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-3" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Model&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="170" y="10" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="SdMHjtnuP0aV-dbJLigc-4" target="SdMHjtnuP0aV-dbJLigc-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NC-T2uHVzg3bfZpJQaHR-3" value="5. The view asks for&lt;br&gt;the updated information&lt;br&gt;from the model" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="SdMHjtnuP0aV-dbJLigc-16" vertex="1" connectable="0">
+          <mxGeometry x="-0.3415" y="11" relative="1" as="geometry">
+            <mxPoint y="-35" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-4" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; View&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="350" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="SdMHjtnuP0aV-dbJLigc-9" target="SdMHjtnuP0aV-dbJLigc-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-6" value="3a. The controller relays&lt;br&gt;information to the model" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="SdMHjtnuP0aV-dbJLigc-5" vertex="1" connectable="0">
+          <mxGeometry x="-0.2615" relative="1" as="geometry">
+            <mxPoint x="-60" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-9" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Controller&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="70" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="SdMHjtnuP0aV-dbJLigc-12" target="SdMHjtnuP0aV-dbJLigc-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-11" value="1. User interacts with the UI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="SdMHjtnuP0aV-dbJLigc-10" vertex="1" connectable="0">
+          <mxGeometry x="-0.1855" y="11" relative="1" as="geometry">
+            <mxPoint x="42" y="21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-12" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;User&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="310" y="250" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="1" source="SdMHjtnuP0aV-dbJLigc-15" target="SdMHjtnuP0aV-dbJLigc-9" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="210" />
+              <mxPoint x="290" y="260" />
+              <mxPoint x="130" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-14" value="2. Signal from the user&#39;s&lt;br&gt;actions reaches the controller" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="SdMHjtnuP0aV-dbJLigc-13" vertex="1" connectable="0">
+          <mxGeometry x="0.4244" y="-2" relative="1" as="geometry">
+            <mxPoint x="-9" y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SdMHjtnuP0aV-dbJLigc-15" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;UI&lt;/font&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="350" y="180" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="D39cGB6Rdaem6eBSDA-C-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" edge="1" parent="1" source="SdMHjtnuP0aV-dbJLigc-9" target="SdMHjtnuP0aV-dbJLigc-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="635" as="sourcePoint" />
+            <mxPoint x="400" y="635" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D39cGB6Rdaem6eBSDA-C-2" value="3b. The controller relays&lt;br&gt;error information to the view" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="263" y="190" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="MVP" id="OGQgs44WfiVVioo7L9Yn">
+    <mxGraphModel dx="1554" dy="914" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-0" />
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-1" parent="UH2LBqOVnAkQZcH8E3uf-0" />
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="UH2LBqOVnAkQZcH8E3uf-1" source="UH2LBqOVnAkQZcH8E3uf-4" target="UH2LBqOVnAkQZcH8E3uf-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-3" value="4. The model returns &lt;br&gt;processed information&lt;br&gt;to the controller" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="UH2LBqOVnAkQZcH8E3uf-2" vertex="1" connectable="0">
+          <mxGeometry x="-0.256" y="-5" relative="1" as="geometry">
+            <mxPoint x="65" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-4" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Model&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="UH2LBqOVnAkQZcH8E3uf-1" vertex="1">
+          <mxGeometry x="170" y="10" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-5" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; View&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="UH2LBqOVnAkQZcH8E3uf-1" vertex="1">
+          <mxGeometry x="350" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="UH2LBqOVnAkQZcH8E3uf-1" source="UH2LBqOVnAkQZcH8E3uf-10" target="UH2LBqOVnAkQZcH8E3uf-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-7" value="3. The controller relays&lt;br&gt;information to the model" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="UH2LBqOVnAkQZcH8E3uf-6" vertex="1" connectable="0">
+          <mxGeometry x="-0.2615" relative="1" as="geometry">
+            <mxPoint x="-60" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;strokeColor=#000099;" parent="UH2LBqOVnAkQZcH8E3uf-1" source="UH2LBqOVnAkQZcH8E3uf-10" target="UH2LBqOVnAkQZcH8E3uf-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-9" value="5. Processed information&lt;br&gt;is passed to the view&lt;br&gt;which then updates the UI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="UH2LBqOVnAkQZcH8E3uf-8" vertex="1" connectable="0">
+          <mxGeometry x="-0.38" y="2" relative="1" as="geometry">
+            <mxPoint x="30" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-10" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Controller&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;(Presenter)&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="UH2LBqOVnAkQZcH8E3uf-1" vertex="1">
+          <mxGeometry x="70" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="UH2LBqOVnAkQZcH8E3uf-1" source="UH2LBqOVnAkQZcH8E3uf-13" target="UH2LBqOVnAkQZcH8E3uf-16" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-12" value="1. User interacts with the UI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="UH2LBqOVnAkQZcH8E3uf-11" vertex="1" connectable="0">
+          <mxGeometry x="-0.1855" y="11" relative="1" as="geometry">
+            <mxPoint x="35" y="21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-13" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;User&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeWidth=2;" parent="UH2LBqOVnAkQZcH8E3uf-1" vertex="1">
+          <mxGeometry x="265" y="260" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;strokeColor=#000099;" parent="UH2LBqOVnAkQZcH8E3uf-1" source="UH2LBqOVnAkQZcH8E3uf-16" target="UH2LBqOVnAkQZcH8E3uf-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-15" value="2. Signal from the user&#39;s&lt;br&gt;actions reaches the controller" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="UH2LBqOVnAkQZcH8E3uf-14" vertex="1" connectable="0">
+          <mxGeometry x="0.4244" y="-2" relative="1" as="geometry">
+            <mxPoint x="-32" y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UH2LBqOVnAkQZcH8E3uf-16" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;UI&lt;/font&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" parent="UH2LBqOVnAkQZcH8E3uf-1" vertex="1">
+          <mxGeometry x="350" y="180" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hGhraDkvLNies2fHHJq6-0" value="Usually in MVP,&lt;div&gt;the presenter also&amp;nbsp;&lt;/div&gt;&lt;div&gt;formats the data&amp;nbsp;&lt;/div&gt;&lt;div&gt;for display in the view&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="UH2LBqOVnAkQZcH8E3uf-1" vertex="1">
+          <mxGeometry x="370" y="50" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="hGhraDkvLNies2fHHJq6-1" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=-0.017;entryY=0.817;entryDx=0;entryDy=0;entryPerimeter=0;" parent="UH2LBqOVnAkQZcH8E3uf-1" target="hGhraDkvLNies2fHHJq6-0" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="140" as="sourcePoint" />
+            <mxPoint x="450" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
